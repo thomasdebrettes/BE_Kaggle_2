@@ -1,0 +1,10 @@
+# Données du cours (trop volumineuses pour GitHub)
+corpus.jsonl
+queries.jsonl
+valid.tsv
+test_final.tsv
+__MACOSX/
+
+# Embeddings et objets sauvegardés
+*.npy
+*.pkl
